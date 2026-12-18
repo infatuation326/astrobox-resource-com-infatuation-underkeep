@@ -1,0 +1,43 @@
+{
+  "item": {
+    "id": "com.infatuation.underkeep",
+    "restype": "quick_app",
+    "name": "地牢之下",
+    "description": "你在井底醒来，手边只剩一盏灯。头顶传来三短一长的铃声，那是妹妹与你约好的信号。\n\n提灯会自动瞄准。你只管走位，避开冲锋和落击，被围住时松手蓄力，震退身边的怪物。清完房间，金色箭头会指向楼梯。血量见底时，也可以拐去泉室碰碰运气。\n\n每次登上新的一层，都能从三项强化里挑一项。让灯火穿过敌群，再折返回来，或是用霜印拖慢敌人，配合霜裂打出额外伤害。四位首领守着回家的路。\n\n灯火熄灭后，你可以翻看本局战绩，把余烬带回营地，点亮永久天赋，再换一位旅者出发。\n\n- 冒险共 24 层，包含四位首领、可选支线和短篇剧情。\n- 初始角色为赤焰旅者。通过第 6 层解锁寒霜术士，通过第 12 层解锁暗影猎手。\n- 24 种强化、6 组组合进化、6 项永久天赋。穿芯与快引各达到二级，就能让灯火折返。\n- 通关冒险后解锁噩梦和无尽。噩梦中敌人更强，结算余烬翻倍。无尽每 24 层进入下一轮，难度逐轮提升。",
+    "preview": [
+      "media/detail-1.png",
+      "media/detail-2.png",
+      "media/detail-3.png"
+    ],
+    "icon": "media/band-icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "infatuation326",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "爱发电链接",
+      "url": "https://afdian.com/item/3162aa86fac511f19a1052540083324c",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.infatuation.underkeep.release.1.0.0.rpk",
+      "versionCode": 18
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.infatuation.underkeep.release.1.0.0.rpk",
+      "versionCode": 18
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
