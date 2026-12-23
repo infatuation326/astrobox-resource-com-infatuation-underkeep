@@ -30,14 +30,26 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.infatuation.underkeep.release.rpk",
-      "versionCode": 19
+      "version": "1.1.0",
+      "file_name": "downloads/com.infatuation.underkeep.release.1.1.0.rpk",
+      "versionCode": 25,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- 新增多种房间任务、随机事件及宝箱怪。\n- 新增 5 类特殊敌人、8 种精英词条。\n- 强化种类从 24 种扩充至 32 种。\n- 新增无尽契约、角色纪录及里程碑。\n- 提高后期难度，优化首领战斗机制。\n- 修复地板遮挡、精英减速外观异常。\n- 修复存档回退、攻击漏判、连续点击误操作等问题。\n- 优化低帧运行逻辑、内存分配。"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.infatuation.underkeep.release.rpk",
-      "versionCode": 19
+      "version": "1.1.0",
+      "file_name": "downloads/com.infatuation.underkeep.release.1.1.0.rpk",
+      "versionCode": 25,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "- 新增多种房间任务、随机事件及宝箱怪。\n- 新增 5 类特殊敌人、8 种精英词条。\n- 强化种类从 24 种扩充至 32 种。\n- 新增无尽契约、角色纪录及里程碑。\n- 提高后期难度，优化首领战斗机制。\n- 修复地板遮挡、精英减速外观异常。\n- 修复存档回退、攻击漏判、连续点击误操作等问题。\n- 优化低帧运行逻辑、内存分配。"
+        }
+      ]
     }
   },
   "ext": {
